@@ -1,0 +1,1093 @@
+{
+  "users": [
+    {
+      "id": "usr-faculty-1",
+      "name": "Dr. Elena Vance",
+      "email": "advisor@student360.edu",
+      "passwordHash": "6180c6b3ce270907b7cc788dd444e11d:82537e57dd87f907bd4e2cb9371c2e90ff8445fd8d887bfc99bf717a898014261839d174187aceb6c5725651d09e38853af4a3e096ae4f20d817a18a9c0dcb8a",
+      "role": "faculty",
+      "department": "Computer Science",
+      "createdAt": "2026-08-01T08:00:00Z"
+    },
+    {
+      "id": "usr-student-1",
+      "name": "Aarav Sharma",
+      "email": "aarav.sharma@student360.edu",
+      "passwordHash": "a5baaf8606ed2db5233139f8cd19431b:9c0e5c6dfe26e590ca155f93c94d7ad5bb0a1b29b1f66b92c0eb023c4c9991a6c78936574ad36c7ef7142d21aad1b09fee72b0492d8533f8ca94c826c50a58ab",
+      "role": "student",
+      "department": "Computer Science",
+      "studentId": "stu-01",
+      "createdAt": "2026-08-18T09:00:00Z"
+    }
+  ],
+  "students": [
+    {
+      "id": "stu-01",
+      "rollNumber": "S360-2401",
+      "name": "Aarav Sharma",
+      "email": "aarav.sharma@student360.edu",
+      "department": "Computer Science",
+      "semester": 5,
+      "cohort": "2024–2028",
+      "advisor": "Dr. Elena Vance",
+      "phone": "+1 (555) 214-8801",
+      "status": "Honors",
+      "enrolledCourseCodes": [
+        "CS301",
+        "CS304",
+        "CS312"
+      ],
+      "createdAt": "2026-08-18T09:00:00Z"
+    },
+    {
+      "id": "stu-02",
+      "rollNumber": "S360-2402",
+      "name": "Maya Lin",
+      "email": "maya.lin@student360.edu",
+      "department": "Data Science",
+      "semester": 5,
+      "cohort": "2024–2028",
+      "advisor": "Dr. Priya Nair",
+      "phone": "+1 (555) 214-8802",
+      "status": "Honors",
+      "enrolledCourseCodes": [
+        "DS210",
+        "CS304",
+        "CS312"
+      ],
+      "createdAt": "2026-08-18T09:05:00Z"
+    },
+    {
+      "id": "stu-03",
+      "rollNumber": "S360-2403",
+      "name": "Liam O’Connor",
+      "email": "liam.oconnor@student360.edu",
+      "department": "Computer Science",
+      "semester": 5,
+      "cohort": "2024–2028",
+      "advisor": "Prof. Arjun Mehta",
+      "phone": "+1 (555) 214-8803",
+      "status": "Probation",
+      "enrolledCourseCodes": [
+        "CS301",
+        "CS304",
+        "CS312"
+      ],
+      "createdAt": "2026-08-18T09:10:00Z"
+    },
+    {
+      "id": "stu-04",
+      "rollNumber": "S360-2404",
+      "name": "Zara Al-Mansoor",
+      "email": "zara.almansoor@student360.edu",
+      "department": "Electronics",
+      "semester": 5,
+      "cohort": "2024–2028",
+      "advisor": "Prof. Marcus Reed",
+      "phone": "+1 (555) 214-8804",
+      "status": "Active",
+      "enrolledCourseCodes": [
+        "EC220",
+        "CS301",
+        "CS312"
+      ],
+      "createdAt": "2026-08-18T09:15:00Z"
+    },
+    {
+      "id": "stu-05",
+      "rollNumber": "S360-2405",
+      "name": "Noah Takahashi",
+      "email": "noah.takahashi@student360.edu",
+      "department": "Data Science",
+      "semester": 5,
+      "cohort": "2024–2028",
+      "advisor": "Dr. Priya Nair",
+      "phone": "+1 (555) 214-8805",
+      "status": "Active",
+      "enrolledCourseCodes": [
+        "DS210",
+        "BA305",
+        "CS312"
+      ],
+      "createdAt": "2026-08-18T09:20:00Z"
+    },
+    {
+      "id": "stu-06",
+      "rollNumber": "S360-2406",
+      "name": "Sofia Alvarez",
+      "email": "sofia.alvarez@student360.edu",
+      "department": "Business Analytics",
+      "semester": 5,
+      "cohort": "2024–2028",
+      "advisor": "Dr. Claire Moreau",
+      "phone": "+1 (555) 214-8806",
+      "status": "Active",
+      "enrolledCourseCodes": [
+        "BA305",
+        "DS210",
+        "CS304"
+      ],
+      "createdAt": "2026-08-18T09:25:00Z"
+    },
+    {
+      "id": "stu-07",
+      "rollNumber": "S360-2407",
+      "name": "Ethan Brooks",
+      "email": "ethan.brooks@student360.edu",
+      "department": "Electronics",
+      "semester": 5,
+      "cohort": "2024–2028",
+      "advisor": "Prof. Marcus Reed",
+      "phone": "+1 (555) 214-8807",
+      "status": "Probation",
+      "enrolledCourseCodes": [
+        "EC220",
+        "CS301",
+        "CS304"
+      ],
+      "createdAt": "2026-08-18T09:30:00Z"
+    },
+    {
+      "id": "stu-08",
+      "rollNumber": "S360-2408",
+      "name": "Ananya Iyer",
+      "email": "ananya.iyer@student360.edu",
+      "department": "Computer Science",
+      "semester": 5,
+      "cohort": "2024–2028",
+      "advisor": "Dr. Elena Vance",
+      "phone": "+1 (555) 214-8808",
+      "status": "Honors",
+      "enrolledCourseCodes": [
+        "CS301",
+        "CS304",
+        "CS312"
+      ],
+      "createdAt": "2026-08-18T09:35:00Z"
+    },
+    {
+      "id": "stu-09",
+      "rollNumber": "S360-2409",
+      "name": "Daniel Kim",
+      "email": "daniel.kim@student360.edu",
+      "department": "Business Analytics",
+      "semester": 5,
+      "cohort": "2024–2028",
+      "advisor": "Dr. Claire Moreau",
+      "phone": "+1 (555) 214-8809",
+      "status": "Active",
+      "enrolledCourseCodes": [
+        "BA305",
+        "DS210",
+        "CS312"
+      ],
+      "createdAt": "2026-08-18T09:40:00Z"
+    },
+    {
+      "id": "stu-10",
+      "rollNumber": "S360-2410",
+      "name": "Chloe Bennett",
+      "email": "chloe.bennett@student360.edu",
+      "department": "Data Science",
+      "semester": 5,
+      "cohort": "2024–2028",
+      "advisor": "Dr. Priya Nair",
+      "phone": "+1 (555) 214-8810",
+      "status": "Active",
+      "enrolledCourseCodes": [
+        "DS210",
+        "CS304",
+        "CS312"
+      ],
+      "createdAt": "2026-08-18T09:45:00Z"
+    }
+  ],
+  "courses": [
+    {
+      "code": "CS301",
+      "title": "Distributed Systems",
+      "department": "Computer Science",
+      "credits": 4,
+      "instructor": "Dr. Elena Vance",
+      "semester": 5
+    },
+    {
+      "code": "CS304",
+      "title": "Database Internals",
+      "department": "Computer Science",
+      "credits": 4,
+      "instructor": "Prof. Arjun Mehta",
+      "semester": 5
+    },
+    {
+      "code": "DS210",
+      "title": "Statistical Machine Learning",
+      "department": "Data Science",
+      "credits": 4,
+      "instructor": "Dr. Priya Nair",
+      "semester": 5
+    },
+    {
+      "code": "EC220",
+      "title": "Embedded Signal Processing",
+      "department": "Electronics",
+      "credits": 3,
+      "instructor": "Prof. Marcus Reed",
+      "semester": 5
+    },
+    {
+      "code": "BA305",
+      "title": "Operations & Decision Modeling",
+      "department": "Business Analytics",
+      "credits": 3,
+      "instructor": "Dr. Claire Moreau",
+      "semester": 5
+    },
+    {
+      "code": "CS312",
+      "title": "Applied AI & Context Protocols",
+      "department": "Computer Science",
+      "credits": 4,
+      "instructor": "Dr. Elena Vance",
+      "semester": 5
+    }
+  ],
+  "attendance": [
+    {
+      "id": "att-001",
+      "studentId": "stu-01",
+      "courseCode": "CS301",
+      "date": "2026-12-01",
+      "status": "Present",
+      "recordedBy": "Dr. Elena Vance"
+    },
+    {
+      "id": "att-002",
+      "studentId": "stu-01",
+      "courseCode": "CS304",
+      "date": "2026-12-02",
+      "status": "Present",
+      "recordedBy": "Dr. Elena Vance"
+    },
+    {
+      "id": "att-003",
+      "studentId": "stu-01",
+      "courseCode": "CS312",
+      "date": "2026-12-03",
+      "status": "Present",
+      "recordedBy": "Dr. Elena Vance"
+    },
+    {
+      "id": "att-004",
+      "studentId": "stu-01",
+      "courseCode": "CS301",
+      "date": "2026-12-04",
+      "status": "Present",
+      "recordedBy": "Dr. Elena Vance"
+    },
+    {
+      "id": "att-005",
+      "studentId": "stu-01",
+      "courseCode": "CS304",
+      "date": "2026-12-05",
+      "status": "Present",
+      "recordedBy": "Dr. Elena Vance"
+    },
+    {
+      "id": "att-006",
+      "studentId": "stu-01",
+      "courseCode": "CS312",
+      "date": "2026-12-07",
+      "status": "Present",
+      "recordedBy": "Dr. Elena Vance"
+    },
+    {
+      "id": "att-007",
+      "studentId": "stu-02",
+      "courseCode": "DS210",
+      "date": "2026-12-01",
+      "status": "Present",
+      "recordedBy": "Dr. Elena Vance"
+    },
+    {
+      "id": "att-008",
+      "studentId": "stu-02",
+      "courseCode": "CS304",
+      "date": "2026-12-02",
+      "status": "Present",
+      "recordedBy": "Dr. Elena Vance"
+    },
+    {
+      "id": "att-009",
+      "studentId": "stu-02",
+      "courseCode": "CS312",
+      "date": "2026-12-03",
+      "status": "Present",
+      "recordedBy": "Dr. Elena Vance"
+    },
+    {
+      "id": "att-010",
+      "studentId": "stu-02",
+      "courseCode": "DS210",
+      "date": "2026-12-04",
+      "status": "Present",
+      "recordedBy": "Dr. Elena Vance"
+    },
+    {
+      "id": "att-011",
+      "studentId": "stu-02",
+      "courseCode": "CS304",
+      "date": "2026-12-05",
+      "status": "Present",
+      "recordedBy": "Dr. Elena Vance"
+    },
+    {
+      "id": "att-012",
+      "studentId": "stu-02",
+      "courseCode": "CS312",
+      "date": "2026-12-07",
+      "status": "Present",
+      "recordedBy": "Dr. Elena Vance"
+    },
+    {
+      "id": "att-013",
+      "studentId": "stu-03",
+      "courseCode": "CS301",
+      "date": "2026-12-01",
+      "status": "Absent",
+      "recordedBy": "Dr. Elena Vance"
+    },
+    {
+      "id": "att-014",
+      "studentId": "stu-03",
+      "courseCode": "CS304",
+      "date": "2026-12-02",
+      "status": "Present",
+      "recordedBy": "Dr. Elena Vance"
+    },
+    {
+      "id": "att-015",
+      "studentId": "stu-03",
+      "courseCode": "CS312",
+      "date": "2026-12-03",
+      "status": "Absent",
+      "recordedBy": "Dr. Elena Vance"
+    },
+    {
+      "id": "att-016",
+      "studentId": "stu-03",
+      "courseCode": "CS301",
+      "date": "2026-12-04",
+      "status": "Present",
+      "recordedBy": "Dr. Elena Vance"
+    },
+    {
+      "id": "att-017",
+      "studentId": "stu-03",
+      "courseCode": "CS304",
+      "date": "2026-12-05",
+      "status": "Absent",
+      "recordedBy": "Dr. Elena Vance"
+    },
+    {
+      "id": "att-018",
+      "studentId": "stu-03",
+      "courseCode": "CS312",
+      "date": "2026-12-07",
+      "status": "Late",
+      "recordedBy": "Dr. Elena Vance"
+    },
+    {
+      "id": "att-019",
+      "studentId": "stu-04",
+      "courseCode": "EC220",
+      "date": "2026-12-01",
+      "status": "Present",
+      "recordedBy": "Dr. Elena Vance"
+    },
+    {
+      "id": "att-020",
+      "studentId": "stu-04",
+      "courseCode": "CS301",
+      "date": "2026-12-02",
+      "status": "Present",
+      "recordedBy": "Dr. Elena Vance"
+    },
+    {
+      "id": "att-021",
+      "studentId": "stu-04",
+      "courseCode": "CS312",
+      "date": "2026-12-03",
+      "status": "Present",
+      "recordedBy": "Dr. Elena Vance"
+    },
+    {
+      "id": "att-022",
+      "studentId": "stu-04",
+      "courseCode": "EC220",
+      "date": "2026-12-04",
+      "status": "Present",
+      "recordedBy": "Dr. Elena Vance"
+    },
+    {
+      "id": "att-023",
+      "studentId": "stu-04",
+      "courseCode": "CS301",
+      "date": "2026-12-05",
+      "status": "Present",
+      "recordedBy": "Dr. Elena Vance"
+    },
+    {
+      "id": "att-024",
+      "studentId": "stu-04",
+      "courseCode": "CS312",
+      "date": "2026-12-07",
+      "status": "Present",
+      "recordedBy": "Dr. Elena Vance"
+    },
+    {
+      "id": "att-025",
+      "studentId": "stu-05",
+      "courseCode": "DS210",
+      "date": "2026-12-01",
+      "status": "Present",
+      "recordedBy": "Dr. Elena Vance"
+    },
+    {
+      "id": "att-026",
+      "studentId": "stu-05",
+      "courseCode": "BA305",
+      "date": "2026-12-02",
+      "status": "Present",
+      "recordedBy": "Dr. Elena Vance"
+    },
+    {
+      "id": "att-027",
+      "studentId": "stu-05",
+      "courseCode": "CS312",
+      "date": "2026-12-03",
+      "status": "Late",
+      "recordedBy": "Dr. Elena Vance"
+    },
+    {
+      "id": "att-028",
+      "studentId": "stu-05",
+      "courseCode": "DS210",
+      "date": "2026-12-04",
+      "status": "Present",
+      "recordedBy": "Dr. Elena Vance"
+    },
+    {
+      "id": "att-029",
+      "studentId": "stu-05",
+      "courseCode": "BA305",
+      "date": "2026-12-05",
+      "status": "Present",
+      "recordedBy": "Dr. Elena Vance"
+    },
+    {
+      "id": "att-030",
+      "studentId": "stu-05",
+      "courseCode": "CS312",
+      "date": "2026-12-07",
+      "status": "Present",
+      "recordedBy": "Dr. Elena Vance"
+    },
+    {
+      "id": "att-031",
+      "studentId": "stu-06",
+      "courseCode": "BA305",
+      "date": "2026-12-01",
+      "status": "Present",
+      "recordedBy": "Dr. Elena Vance"
+    },
+    {
+      "id": "att-032",
+      "studentId": "stu-06",
+      "courseCode": "DS210",
+      "date": "2026-12-02",
+      "status": "Absent",
+      "recordedBy": "Dr. Elena Vance"
+    },
+    {
+      "id": "att-033",
+      "studentId": "stu-06",
+      "courseCode": "CS304",
+      "date": "2026-12-03",
+      "status": "Present",
+      "recordedBy": "Dr. Elena Vance"
+    },
+    {
+      "id": "att-034",
+      "studentId": "stu-06",
+      "courseCode": "BA305",
+      "date": "2026-12-04",
+      "status": "Present",
+      "recordedBy": "Dr. Elena Vance"
+    },
+    {
+      "id": "att-035",
+      "studentId": "stu-06",
+      "courseCode": "DS210",
+      "date": "2026-12-05",
+      "status": "Present",
+      "recordedBy": "Dr. Elena Vance"
+    },
+    {
+      "id": "att-036",
+      "studentId": "stu-06",
+      "courseCode": "CS304",
+      "date": "2026-12-07",
+      "status": "Present",
+      "recordedBy": "Dr. Elena Vance"
+    },
+    {
+      "id": "att-037",
+      "studentId": "stu-07",
+      "courseCode": "EC220",
+      "date": "2026-12-01",
+      "status": "Absent",
+      "recordedBy": "Dr. Elena Vance"
+    },
+    {
+      "id": "att-038",
+      "studentId": "stu-07",
+      "courseCode": "CS301",
+      "date": "2026-12-02",
+      "status": "Absent",
+      "recordedBy": "Dr. Elena Vance"
+    },
+    {
+      "id": "att-039",
+      "studentId": "stu-07",
+      "courseCode": "CS304",
+      "date": "2026-12-03",
+      "status": "Absent",
+      "recordedBy": "Dr. Elena Vance"
+    },
+    {
+      "id": "att-040",
+      "studentId": "stu-07",
+      "courseCode": "EC220",
+      "date": "2026-12-04",
+      "status": "Present",
+      "recordedBy": "Dr. Elena Vance"
+    },
+    {
+      "id": "att-041",
+      "studentId": "stu-07",
+      "courseCode": "CS301",
+      "date": "2026-12-05",
+      "status": "Late",
+      "recordedBy": "Dr. Elena Vance"
+    },
+    {
+      "id": "att-042",
+      "studentId": "stu-07",
+      "courseCode": "CS304",
+      "date": "2026-12-07",
+      "status": "Present",
+      "recordedBy": "Dr. Elena Vance"
+    },
+    {
+      "id": "att-043",
+      "studentId": "stu-08",
+      "courseCode": "CS301",
+      "date": "2026-12-01",
+      "status": "Present",
+      "recordedBy": "Dr. Elena Vance"
+    },
+    {
+      "id": "att-044",
+      "studentId": "stu-08",
+      "courseCode": "CS304",
+      "date": "2026-12-02",
+      "status": "Present",
+      "recordedBy": "Dr. Elena Vance"
+    },
+    {
+      "id": "att-045",
+      "studentId": "stu-08",
+      "courseCode": "CS312",
+      "date": "2026-12-03",
+      "status": "Present",
+      "recordedBy": "Dr. Elena Vance"
+    },
+    {
+      "id": "att-046",
+      "studentId": "stu-08",
+      "courseCode": "CS301",
+      "date": "2026-12-04",
+      "status": "Present",
+      "recordedBy": "Dr. Elena Vance"
+    },
+    {
+      "id": "att-047",
+      "studentId": "stu-08",
+      "courseCode": "CS304",
+      "date": "2026-12-05",
+      "status": "Present",
+      "recordedBy": "Dr. Elena Vance"
+    },
+    {
+      "id": "att-048",
+      "studentId": "stu-08",
+      "courseCode": "CS312",
+      "date": "2026-12-07",
+      "status": "Present",
+      "recordedBy": "Dr. Elena Vance"
+    },
+    {
+      "id": "att-049",
+      "studentId": "stu-09",
+      "courseCode": "BA305",
+      "date": "2026-12-01",
+      "status": "Present",
+      "recordedBy": "Dr. Elena Vance"
+    },
+    {
+      "id": "att-050",
+      "studentId": "stu-09",
+      "courseCode": "DS210",
+      "date": "2026-12-02",
+      "status": "Present",
+      "recordedBy": "Dr. Elena Vance"
+    },
+    {
+      "id": "att-051",
+      "studentId": "stu-09",
+      "courseCode": "CS312",
+      "date": "2026-12-03",
+      "status": "Present",
+      "recordedBy": "Dr. Elena Vance"
+    },
+    {
+      "id": "att-052",
+      "studentId": "stu-09",
+      "courseCode": "BA305",
+      "date": "2026-12-04",
+      "status": "Excused",
+      "recordedBy": "Dr. Elena Vance"
+    },
+    {
+      "id": "att-053",
+      "studentId": "stu-09",
+      "courseCode": "DS210",
+      "date": "2026-12-05",
+      "status": "Present",
+      "recordedBy": "Dr. Elena Vance"
+    },
+    {
+      "id": "att-054",
+      "studentId": "stu-09",
+      "courseCode": "CS312",
+      "date": "2026-12-07",
+      "status": "Present",
+      "recordedBy": "Dr. Elena Vance"
+    },
+    {
+      "id": "att-055",
+      "studentId": "stu-10",
+      "courseCode": "DS210",
+      "date": "2026-12-01",
+      "status": "Present",
+      "recordedBy": "Dr. Elena Vance"
+    },
+    {
+      "id": "att-056",
+      "studentId": "stu-10",
+      "courseCode": "CS304",
+      "date": "2026-12-02",
+      "status": "Present",
+      "recordedBy": "Dr. Elena Vance"
+    },
+    {
+      "id": "att-057",
+      "studentId": "stu-10",
+      "courseCode": "CS312",
+      "date": "2026-12-03",
+      "status": "Present",
+      "recordedBy": "Dr. Elena Vance"
+    },
+    {
+      "id": "att-058",
+      "studentId": "stu-10",
+      "courseCode": "DS210",
+      "date": "2026-12-04",
+      "status": "Present",
+      "recordedBy": "Dr. Elena Vance"
+    },
+    {
+      "id": "att-059",
+      "studentId": "stu-10",
+      "courseCode": "CS304",
+      "date": "2026-12-05",
+      "status": "Present",
+      "recordedBy": "Dr. Elena Vance"
+    },
+    {
+      "id": "att-060",
+      "studentId": "stu-10",
+      "courseCode": "CS312",
+      "date": "2026-12-07",
+      "status": "Present",
+      "recordedBy": "Dr. Elena Vance"
+    }
+  ],
+  "marks": [
+    {
+      "id": "mrk-001",
+      "studentId": "stu-01",
+      "courseCode": "CS301",
+      "assessment": "Midterm Exam",
+      "internalScore": 28,
+      "internalMax": 30,
+      "examScore": 65,
+      "examMax": 70,
+      "recordedAt": "2026-11-18"
+    },
+    {
+      "id": "mrk-002",
+      "studentId": "stu-01",
+      "courseCode": "CS304",
+      "assessment": "Midterm Exam",
+      "internalScore": 27,
+      "internalMax": 30,
+      "examScore": 62,
+      "examMax": 70,
+      "recordedAt": "2026-11-20"
+    },
+    {
+      "id": "mrk-003",
+      "studentId": "stu-01",
+      "courseCode": "CS312",
+      "assessment": "Protocol Lab 1",
+      "internalScore": 29,
+      "internalMax": 30,
+      "examScore": 66,
+      "examMax": 70,
+      "recordedAt": "2026-11-25"
+    },
+    {
+      "id": "mrk-004",
+      "studentId": "stu-02",
+      "courseCode": "DS210",
+      "assessment": "Midterm Exam",
+      "internalScore": 29,
+      "internalMax": 30,
+      "examScore": 64,
+      "examMax": 70,
+      "recordedAt": "2026-11-19"
+    },
+    {
+      "id": "mrk-005",
+      "studentId": "stu-02",
+      "courseCode": "CS304",
+      "assessment": "Midterm Exam",
+      "internalScore": 26,
+      "internalMax": 30,
+      "examScore": 60,
+      "examMax": 70,
+      "recordedAt": "2026-11-20"
+    },
+    {
+      "id": "mrk-006",
+      "studentId": "stu-03",
+      "courseCode": "CS301",
+      "assessment": "Midterm Exam",
+      "internalScore": 16,
+      "internalMax": 30,
+      "examScore": 34,
+      "examMax": 70,
+      "recordedAt": "2026-11-18"
+    },
+    {
+      "id": "mrk-007",
+      "studentId": "stu-03",
+      "courseCode": "CS304",
+      "assessment": "Midterm Exam",
+      "internalScore": 17,
+      "internalMax": 30,
+      "examScore": 36,
+      "examMax": 70,
+      "recordedAt": "2026-11-20"
+    },
+    {
+      "id": "mrk-008",
+      "studentId": "stu-04",
+      "courseCode": "EC220",
+      "assessment": "Midterm Exam",
+      "internalScore": 25,
+      "internalMax": 30,
+      "examScore": 56,
+      "examMax": 70,
+      "recordedAt": "2026-11-21"
+    },
+    {
+      "id": "mrk-009",
+      "studentId": "stu-04",
+      "courseCode": "CS301",
+      "assessment": "Midterm Exam",
+      "internalScore": 24,
+      "internalMax": 30,
+      "examScore": 54,
+      "examMax": 70,
+      "recordedAt": "2026-11-18"
+    },
+    {
+      "id": "mrk-010",
+      "studentId": "stu-05",
+      "courseCode": "DS210",
+      "assessment": "Midterm Exam",
+      "internalScore": 23,
+      "internalMax": 30,
+      "examScore": 51,
+      "examMax": 70,
+      "recordedAt": "2026-11-19"
+    },
+    {
+      "id": "mrk-011",
+      "studentId": "stu-05",
+      "courseCode": "BA305",
+      "assessment": "Midterm Exam",
+      "internalScore": 24,
+      "internalMax": 30,
+      "examScore": 55,
+      "examMax": 70,
+      "recordedAt": "2026-11-22"
+    },
+    {
+      "id": "mrk-012",
+      "studentId": "stu-06",
+      "courseCode": "BA305",
+      "assessment": "Midterm Exam",
+      "internalScore": 26,
+      "internalMax": 30,
+      "examScore": 58,
+      "examMax": 70,
+      "recordedAt": "2026-11-22"
+    },
+    {
+      "id": "mrk-013",
+      "studentId": "stu-06",
+      "courseCode": "DS210",
+      "assessment": "Midterm Exam",
+      "internalScore": 22,
+      "internalMax": 30,
+      "examScore": 49,
+      "examMax": 70,
+      "recordedAt": "2026-11-19"
+    },
+    {
+      "id": "mrk-014",
+      "studentId": "stu-07",
+      "courseCode": "EC220",
+      "assessment": "Midterm Exam",
+      "internalScore": 15,
+      "internalMax": 30,
+      "examScore": 39,
+      "examMax": 70,
+      "recordedAt": "2026-11-21"
+    },
+    {
+      "id": "mrk-015",
+      "studentId": "stu-07",
+      "courseCode": "CS301",
+      "assessment": "Midterm Exam",
+      "internalScore": 18,
+      "internalMax": 30,
+      "examScore": 40,
+      "examMax": 70,
+      "recordedAt": "2026-11-18"
+    },
+    {
+      "id": "mrk-016",
+      "studentId": "stu-08",
+      "courseCode": "CS301",
+      "assessment": "Midterm Exam",
+      "internalScore": 29,
+      "internalMax": 30,
+      "examScore": 67,
+      "examMax": 70,
+      "recordedAt": "2026-11-18"
+    },
+    {
+      "id": "mrk-017",
+      "studentId": "stu-08",
+      "courseCode": "CS312",
+      "assessment": "Protocol Lab 1",
+      "internalScore": 28,
+      "internalMax": 30,
+      "examScore": 65,
+      "examMax": 70,
+      "recordedAt": "2026-11-25"
+    },
+    {
+      "id": "mrk-018",
+      "studentId": "stu-09",
+      "courseCode": "BA305",
+      "assessment": "Midterm Exam",
+      "internalScore": 25,
+      "internalMax": 30,
+      "examScore": 57,
+      "examMax": 70,
+      "recordedAt": "2026-11-22"
+    },
+    {
+      "id": "mrk-019",
+      "studentId": "stu-10",
+      "courseCode": "DS210",
+      "assessment": "Midterm Exam",
+      "internalScore": 27,
+      "internalMax": 30,
+      "examScore": 59,
+      "examMax": 70,
+      "recordedAt": "2026-11-19"
+    },
+    {
+      "id": "mrk-020",
+      "studentId": "stu-10",
+      "courseCode": "CS312",
+      "assessment": "Protocol Lab 1",
+      "internalScore": 26,
+      "internalMax": 30,
+      "examScore": 58,
+      "examMax": 70,
+      "recordedAt": "2026-11-25"
+    }
+  ],
+  "assignments": [
+    {
+      "id": "asg-001",
+      "studentId": "stu-01",
+      "courseCode": "CS301",
+      "title": "Raft Consensus State Machine",
+      "description": "Implement leader election and log replication with unit tests.",
+      "dueDate": "2026-12-10",
+      "status": "Graded",
+      "score": 96,
+      "maxScore": 100,
+      "submittedAt": "2026-12-06",
+      "feedback": "Clean snapshot handling and deterministic network partitions."
+    },
+    {
+      "id": "asg-002",
+      "studentId": "stu-02",
+      "courseCode": "DS210",
+      "title": "Bayesian Ridge Calibration",
+      "description": "Compare posterior predictive intervals across synthetic datasets.",
+      "dueDate": "2026-12-09",
+      "status": "Submitted",
+      "maxScore": 100,
+      "submittedAt": "2026-12-07"
+    },
+    {
+      "id": "asg-003",
+      "studentId": "stu-03",
+      "courseCode": "CS301",
+      "title": "Raft Consensus State Machine",
+      "description": "Implement leader election and log replication with unit tests.",
+      "dueDate": "2026-12-04",
+      "status": "Overdue",
+      "maxScore": 100
+    },
+    {
+      "id": "asg-004",
+      "studentId": "stu-03",
+      "courseCode": "CS304",
+      "title": "B+ Tree Page Compaction",
+      "description": "Add split and merge operators for variable-length keys.",
+      "dueDate": "2026-12-12",
+      "status": "Pending",
+      "maxScore": 100
+    },
+    {
+      "id": "asg-005",
+      "studentId": "stu-04",
+      "courseCode": "EC220",
+      "title": "FIR Filter Fixed-Point Quantization",
+      "description": "Analyze SNR degradation across Q15 and Q31 registers.",
+      "dueDate": "2026-12-11",
+      "status": "Submitted",
+      "maxScore": 100,
+      "submittedAt": "2026-12-07"
+    },
+    {
+      "id": "asg-006",
+      "studentId": "stu-05",
+      "courseCode": "CS312",
+      "title": "MCP Tool Schema Specification",
+      "description": "Author JSON-RPC 2.0 tool schemas for academic workflows.",
+      "dueDate": "2026-12-14",
+      "status": "Pending",
+      "maxScore": 100
+    },
+    {
+      "id": "asg-007",
+      "studentId": "stu-06",
+      "courseCode": "BA305",
+      "title": "Linear Supply Optimization",
+      "description": "Formulate simplex dual constraints for multi-hub logistics.",
+      "dueDate": "2026-12-08",
+      "status": "Graded",
+      "score": 88,
+      "maxScore": 100,
+      "submittedAt": "2026-12-05",
+      "feedback": "Strong sensitivity table interpretation."
+    },
+    {
+      "id": "asg-008",
+      "studentId": "stu-07",
+      "courseCode": "EC220",
+      "title": "FIR Filter Fixed-Point Quantization",
+      "description": "Analyze SNR degradation across Q15 and Q31 registers.",
+      "dueDate": "2026-12-03",
+      "status": "Overdue",
+      "maxScore": 100
+    },
+    {
+      "id": "asg-009",
+      "studentId": "stu-08",
+      "courseCode": "CS312",
+      "title": "MCP Tool Schema Specification",
+      "description": "Author JSON-RPC 2.0 tool schemas for academic workflows.",
+      "dueDate": "2026-12-10",
+      "status": "Graded",
+      "score": 98,
+      "maxScore": 100,
+      "submittedAt": "2026-12-06",
+      "feedback": "Exemplary schema validation and resource URI design."
+    },
+    {
+      "id": "asg-010",
+      "studentId": "stu-09",
+      "courseCode": "BA305",
+      "title": "Linear Supply Optimization",
+      "description": "Formulate simplex dual constraints for multi-hub logistics.",
+      "dueDate": "2026-12-11",
+      "status": "Pending",
+      "maxScore": 100
+    },
+    {
+      "id": "asg-011",
+      "studentId": "stu-10",
+      "courseCode": "CS304",
+      "title": "B+ Tree Page Compaction",
+      "description": "Add split and merge operators for variable-length keys.",
+      "dueDate": "2026-12-09",
+      "status": "Submitted",
+      "maxScore": 100,
+      "submittedAt": "2026-12-07"
+    },
+    {
+      "id": "asg-012",
+      "studentId": "stu-01",
+      "courseCode": "CS312",
+      "title": "MCP Tool Schema Specification",
+      "description": "Author JSON-RPC 2.0 tool schemas for academic workflows.",
+      "dueDate": "2026-12-14",
+      "status": "Pending",
+      "maxScore": 100
+    }
+  ]
+}

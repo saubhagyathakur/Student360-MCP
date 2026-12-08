@@ -1,0 +1,6 @@
+{
+  "name": "Student360 MCP",
+  "description": "A complete platform for student profiles, attendance, marks, assignments, Model Context Protocol server, and AI academic assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
